@@ -2,6 +2,12 @@
 
 This repository contains Databricks-oriented notebooks, exports, and sample datasets.
 
+## New to Databricks?
+
+If you do not have an account yet, create one on the official Databricks site and start with the free/trial option. It is a great way to explore notebooks, Spark, and Delta Lake at no cost at first (until usage limits are reached).
+
+Small encouragement: if you want to get the most from this repo, set up your Databricks account first and run the notebooks there.
+
 ## Reorganized structure
 
 ```text
